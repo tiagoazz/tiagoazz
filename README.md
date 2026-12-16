@@ -1,6 +1,6 @@
-<!-- Cabeçalho com o Logo da Robotik (apontando para o arquivo exato que você subiu) -->
+<!-- Cabeçalho com Logo da Robotik -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tiagoazz/tiagoazz/main/logo%20robotik.jpg" alt="Logo Robotik" width="170" />
+  <img src="https://raw.githubusercontent.com/tiagoazz/tiagoazz/main/robotik.jpg" alt="Robotik" width="150" />
   <h1>Tiago Azevedo Massarin</h1>
   <p><strong>Engenheiro de IA • Administrador de Redes (Cisco) • Programador Sênior • Ethical Hacker (Red & Blue Team) • Business Partner • FATEC</strong></p>
 </div>
@@ -74,9 +74,8 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 
 ---
 
-### 📌 Destaques & Repositórios Principais
+### 📈 Atividade & Métricas no GitHub
 
-- 🔹 **Robotik Farol:** CRM omnichannel e motor de agentes de IA no WhatsApp com pipelines Kanban, rotação multi-chip e automações via webhooks.
-- 🔹 **VERSO (NR-1):** Plataforma de avaliação de riscos psicossociais e estruturação de PGR corporativo.
-- 🔹 **Athos Minuta IA:** Automação inteligente de minutas jurídicas e análise documental.
-- 🔹 **Viabilize RH:** Consultoria estratégica em gente, cultura, recrutamento e gestão de resultados.
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=tiagoazz&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
