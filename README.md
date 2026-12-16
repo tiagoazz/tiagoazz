@@ -1,11 +1,11 @@
-<!-- Cabeçalho com Logo da Robotik -->
+<!-- Cabeçalho Executivo com Logo da Robotik -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tiagoazz/tiagoazz/main/robotik.jpg" alt="Robotik" width="150" />
+  <img src="https://raw.githubusercontent.com/tiagoazz/tiagoazz/main/logo%20robotik.jpg" alt="Robotik" width="160" />
   <h1>Tiago Azevedo Massarin</h1>
   <p><strong>Engenheiro de IA • Administrador de Redes (Cisco) • Programador Sênior • Ethical Hacker (Red & Blue Team) • Business Partner • FATEC</strong></p>
 </div>
 
-<!-- Badges de Contato e Cartão Digital -->
+<!-- Badges de Contato e Ecossistema -->
 <div align="center">
   <a href="https://linktr.ee/tiago.azevedo.massarin" target="_blank">
     <img src="https://img.shields.io/badge/Cart%C3%A3o_Digital-Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white" />
@@ -24,16 +24,16 @@
 
 ### 🚀 Atuação Estratégica, Engenharia & Cibersegurança
 
-Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**, **Administração de Redes & Cibersegurança (Red Team & Blue Team)**, **Desenvolvimento Sênior** e **Business Partner (Informática para Negócios, RH e Resultados)**:
+Profissional multidisciplinar com atuação integrada entre **Engenharia de Inteligência Artificial**, **Administração de Redes & Cibersegurança (Red Team & Blue Team)**, **Desenvolvimento Sênior** e **Business Partner (Informática para Negócios, RH e Resultados)**:
 
-- 🤖 **Engenheiro de IA & Automação:** Arquitetura de agentes autônomos, orquestração multi-agente, pipelines de processamento de voz/vídeo, integrações via APIs/Webhooks e plataformas SaaS B2B (**Robotik Farol**, **VERSO NR-1**, **Athos Minuta IA**).
-- 💻 **Programador Sênior (Full-Stack & SaaS):** Desenvolvimento de aplicações escaláveis, CRMs omnichannel, bancos de dados relacionais, sistemas de pagamentos recorrentes e arquitetura multi-tenant.
-- 🛡️ **Administrador de Redes & Ethical Hacker (Blue Team & Red Team):** Projeto e operação de topologias corporativas Cisco, defesa de perímetro e endpoints (**Blue Team**), testes de intrusão, análise de vulnerabilidades e engenharia social defensiva (**Red Team**), além de adequação técnica à LGPD.
-- 🤝 **Business Partner, RH & Resultados:** Alinhamento estratégico entre pessoas, processos e tecnologia — gestão de riscos psicossociais (NR-1), recrutamento estruturado (**Viabilize RH**), People Analytics, modelagem de ROI e governança corporativa.
+- 🤖 **Engenharia de IA & Automação:** Arquitetura de agentes autônomos, orquestração multi-agente, pipelines de processamento de voz e vídeo, integrações via APIs/Webhooks e plataformas SaaS B2B (**Robotik Farol**, **VERSO NR-1**, **Athos Minuta IA**).
+- 💻 **Engenharia de Software Sênior (Full-Stack & SaaS):** Desenvolvimento de aplicações escaláveis, CRMs omnichannel, bancos de dados relacionais, sistemas de pagamentos recorrentes e arquitetura multi-tenant.
+- 🛡️ **Administração de Redes & Cibersegurança (Blue Team & Red Team):** Projeto e operação de topologias corporativas Cisco, defesa de perímetro e endpoints (**Blue Team**), testes de intrusão, análise de vulnerabilidades e engenharia social defensiva (**Red Team**), além de governança e adequação técnica à LGPD.
+- 🤝 **Business Partner, RH & Resultados:** Alinhamento estratégico entre tecnologia, pessoas e negócios — gestão de riscos psicossociais (NR-1), recrutamento estruturado (**Viabilize RH**), People Analytics, modelagem de ROI e eficiência operacional.
 
 ---
 
-### 🧠 Matriz de Skills (Infraestrutura, Cibersegurança, Software, IA & Negócios)
+### 🧠 Matriz de Competências Técnicas & Corporativas
 
 | Domínio | Competências, Protocolos & Tecnologias |
 | :--- | :--- |
@@ -45,7 +45,7 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 
 ---
 
-### 🏅 Formação Acadêmica & Certificações Verificadas
+### 🏅 Formação Acadêmica & Certificações
 
 <div align="center">
   <img src="https://img.shields.io/badge/FATEC-Inform%C3%A1tica_para_Neg%C3%B3cios-B91C1C?style=for-the-badge&logo=academia&logoColor=white" />
@@ -74,8 +74,9 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 
 ---
 
-### 📈 Atividade & Métricas no GitHub
+### 📌 Ecossistema & Projetos em Produção
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=tiagoazz&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+- 🔹 **Robotik Farol (`app.robotikoficial.cloud`):** CRM omnichannel e motor de agentes de IA no WhatsApp com pipelines Kanban, rotação multi-chip e automações via webhooks.
+- 🔹 **VERSO (NR-1):** Plataforma de avaliação de riscos psicossociais e estruturação de Programa de Gerenciamento de Riscos (PGR).
+- 🔹 **Athos Minuta IA:** Automação inteligente de minutas jurídicas, triagem diagnóstica e análise documental.
+- 🔹 **Viabilize RH:** Consultoria estratégica em gente, cultura, recrutamento e gestão orientada a resultados.
