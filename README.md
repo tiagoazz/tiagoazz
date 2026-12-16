@@ -1,15 +1,8 @@
-<!-- Cabeçalho com a Imagem Inicial Robotik -->
+<!-- Cabeçalho com Logo da Robotik -->
 <div align="center">
-  <img src="./robotik.jpg" alt="Robotik Logo" width="160" />
-  <h1 style="margin-top: 10px;">Tiago Azevedo Massarin</h1>
+  <img src="https://raw.githubusercontent.com/tiagoazz/tiagoazz/main/robotik.jpg" alt="Robotik" width="150" />
+  <h1>Tiago Azevedo Massarin</h1>
   <p><strong>Engenheiro de IA • Administrador de Redes (Cisco) • Programador Sênior • Ethical Hacker (Red & Blue Team) • Business Partner • FATEC</strong></p>
-</div>
-
-<!-- Texto Animado com Efeito de Digitação -->
-<div align="center">
-  <a href="https://linktr.ee/tiago.azevedo.massarin">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=true&repeat=true&width=840&height=70&lines=Engenheiro+de+IA+%7C+Administrador+de+Redes+%7C+Programador+S%C3%AAnior;Ethical+Hacker+(Red+e+Blue+Team)+%7C+Business+Partner+%7C+FATEC" alt="Typing SVG" />
-  </a>
 </div>
 
 <!-- Badges de Contato e Cartão Digital -->
