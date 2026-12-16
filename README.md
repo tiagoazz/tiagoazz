@@ -6,7 +6,7 @@
 <!-- Texto Animado com Efeito de Digitação -->
 <div align="center">
   <a href="https://linktr.ee/tiago.azevedo.massarin">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=true&repeat=true&width=840&height=75&lines=Engenheiro+de+IA+%7C+Administrador+de+Redes+%7C+Programador+S%C3%AAnior;Ethical+Hacker+(Red+e+Blue+Team)+%7C+Business+Partner+%7C+ADS+e+Adm" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=75&lines=Engenheiro+de+IA+%7C+Administrador+de+Redes+%7C+Programador+S%C3%AAnior;Ethical+Hacker+(Red+e+Blue+Team)+%7C+Business+Partner+%7C+FATEC" alt="Typing SVG" />
   </a>
 </div>
 
@@ -29,12 +29,12 @@
 
 ### 🚀 Atuação Estratégica, Engenharia & Cibersegurança
 
-Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**, **Administração de Redes & Cibersegurança (Red Team & Blue Team)**, **Desenvolvimento Sênior** e **Business Partner (Negócios, RH e Resultados)**:
+Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**, **Administração de Redes & Cibersegurança (Red Team & Blue Team)**, **Desenvolvimento Sênior** e **Business Partner (Informática para Negócios, RH e Resultados)**:
 
 - 🤖 **Engenheiro de IA & Automação:** Arquitetura de agentes autônomos, orquestração multi-agente, pipelines de processamento de voz/vídeo, integrações via APIs/Webhooks e plataformas SaaS B2B (**Robotik Farol**, **VERSO NR-1**, **Athos Minuta IA**).
 - 💻 **Programador Sênior (Full-Stack & SaaS):** Desenvolvimento de aplicações escaláveis, CRMs omnichannel, bancos de dados relacionais, sistemas de pagamentos recorrentes e arquitetura multi-tenant.
 - 🛡️ **Administrador de Redes & Ethical Hacker (Blue Team & Red Team):** Projeto e operação de topologias corporativas Cisco, defesa de perímetro e endpoints (**Blue Team**), testes de intrusão, análise de vulnerabilidades e engenharia social defensiva (**Red Team**), além de adequação técnica à LGPD.
-- 🤝 **Business Partner, RH & Resultados:** Alinhamento estratégico entre pessoas, processos e tecnologia — gestão de riscos psicossociais (NR-1), recrutamento e seleção estruturado (**Viabilize RH**), People Analytics, modelagem de ROI e governança corporativa.
+- 🤝 **Business Partner, RH & Resultados:** Alinhamento estratégico entre tecnologia, pessoas e negócios — gestão de riscos psicossociais (NR-1), recrutamento estruturado (**Viabilize RH**), People Analytics, modelagem de ROI e governança corporativa.
 
 ---
 
@@ -44,17 +44,17 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 | :--- | :--- |
 | **🛡️ Cibersegurança (Red & Blue Team)** | `Ethical Hacking` • `Pentest & Análise de Vulnerabilidades` • `Nmap / Wireshark / Scapy` • `Hardening Linux & Windows` • `Firewalls (Cisco IOS / ASA) & ACLs` • `VPN IPsec Site-to-Site` • `AAA & Mitigação Camada 2` • `Endpoint Security` • `Forense & Resposta a Incidentes` • `LGPD Compliance` |
 | **🌐 Administração de Redes & Infra** | `Cisco IOS` • `Routing & Switching (CCNA)` • `VLANs & Subnetting (IPv4/IPv6)` • `Servidores Linux` • `DNS / DHCP / HTTP(S) / SSH` • `Cabeamento Estruturado & Camada Física` • `Cloudflare & GCP` |
-| **💻 Engenharia de Software (ADS)** | `Python` • `JavaScript / TypeScript` • `Node.js` • `React` • `HTML5 / CSS3` • `PostgreSQL & MySQL` • `REST APIs & Webhooks` • `OpenFire (XMPP)` • `Docker` • `Git / GitHub Actions` • `Arquitetura Multi-Tenant SaaS` |
+| **💻 Engenharia de Software** | `Python` • `JavaScript / TypeScript` • `Node.js` • `React` • `HTML5 / CSS3` • `PostgreSQL & MySQL` • `REST APIs & Webhooks` • `OpenFire (XMPP)` • `Docker` • `Git / GitHub` • `Arquitetura Multi-Tenant SaaS` |
 | **🤖 Inteligência Artificial & Dados** | `Agentes Autônomos & LLMs` • `Engenharia de Prompt & RAG` • `OpenRouter` • `n8n (Workflows Avançados)` • `Whisper (Speech-to-Text)` • `TTS & Automação de Mídia (FFmpeg)` • `WhatsApp Cloud API` • `Data Analytics & KPIs` |
-| **📊 Negócios, RH & Gestão de Pessoas** | `HR Business Partner` • `Gestão de Riscos Psicossociais (NR-1 / PGR)` • `Recrutamento, Seleção & Headhunting` • `People Analytics & Avaliação de Desempenho` • `Plano de Cargos, Salários & Folha` • `Planejamento Estratégico & ROI` • `Gestão de Processos (BPM)` • `Análise Financeira & Fluxo de Caixa` |
+| **📊 Negócios, RH & Gestão de Pessoas** | `HR Business Partner` • `Informática para Negócios` • `Gestão de Riscos Psicossociais (NR-1 / PGR)` • `Recrutamento, Seleção & Headhunting` • `People Analytics & Avaliação de Desempenho` • `Plano de Cargos, Salários & Folha` • `Planejamento Estratégico & ROI` • `Gestão de Processos (BPM)` • `Análise Financeira & Fluxo de Caixa` |
 
 ---
 
 ### 🏅 Formação Acadêmica & Certificações Verificadas
 
 <div align="center">
+  <img src="https://img.shields.io/badge/FATEC-Inform%C3%A1tica_para_Neg%C3%B3cios-B91C1C?style=for-the-badge&logo=academia&logoColor=white" />
   <img src="https://img.shields.io/badge/Cisco-CCNAv7_ITN_%7C_SRWE_%7C_ENSA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cisco-Network_e_Endpoint_Security-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
   <img src="https://img.shields.io/badge/Cybersecurity-Red_e_Blue_Team-DC2626?style=for-the-badge&logo=kalilinux&logoColor=white" />
   <img src="https://img.shields.io/badge/Intelbras_iTEC-Camada_F%C3%ADsica_e_Redes-00A335?style=for-the-badge&logo=shield&logoColor=white" />
 </div>
@@ -63,7 +63,7 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 
 | Área | Formação / Certificação | Instituição / Emissor |
 | :--- | :--- | :--- |
-| **Graduação & Tecnologia** | **Bacharelado em Administração de Empresas**, **Análise e Desenvolvimento de Sistemas (ADS)** & **Técnico em Informática** | FAMAR / Ensino Superior & SENAC |
+| **Ensino Superior & Técnico** | **Informática para Negócios**, **Bacharelado em Administração de Empresas**, **Análise e Desenvolvimento de Sistemas (ADS)** & **Técnico em Informática** | FATEC / FAMAR / SENAC |
 | **Redes & Cisco** | **CCNAv7:** Introduction to Networks (ITN), Switching, Routing & Wireless Essentials (SRWE) e Enterprise Networking, Security & Automation (ENSA) | Cisco Networking Academy / SENAC & SENAI |
 | **Cibersegurança & CyberOps** | **Network Security**, **Endpoint Security**, **CyberOps / Segurança Cibernética** & **Networking Basics** (+ Cisco Learn-A-Thon 2024 Award) | Cisco Networking Academy / SENAC & SENAI |
 | **Infraestrutura & TI** | **Infraestrutura Web** & **Redes / Camada Física** | Intelbras iTEC / Danki Code |
@@ -79,7 +79,7 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 
 ---
 
-### 📊 Métricas & Atividade no GitHub
+### 📊 Métricas & Gráfico de Atividade no GitHub
 
 <div align="center">
   <img height="175em" src="https://github-readme-stats.vercel.app/api?username=tiagoazz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
@@ -90,12 +90,8 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=tiagoazz&theme=tokyonight&hide_border=true" />
 </div>
 
----
-
-### 🐍 Gráfico de Contribuições Animado (Snake)
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tiagoazz/tiagoazz/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tiagoazz&theme=tokyo-night&hide_border=true&area=true" width="95%" />
 </div>
 
 <!-- Rodapé Animado -->
