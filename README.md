@@ -1,8 +1,8 @@
-<!-- Logo da Robotik em cima e Faixa logo abaixo -->
+<!-- Logo da Robotik (já carregado no repositório) -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/tiagoazz/tiagoazz/main/logo%20robotik.jpg" alt="Logo Robotik" width="160" />
-  <br/><br/>
-  <img src="https://raw.githubusercontent.com/tiagoazz/tiagoazz/main/faixa-topo.jpg" alt="Tiago Azevedo Massarin - Banner" width="100%" />
+  <h1>Tiago Azevedo Massarin</h1>
+  <p><strong>Engenheiro de IA • Administrador de Redes (Cisco) • Programador Sênior • Ethical Hacker (Red & Blue Team) • Business Partner • FATEC</strong></p>
 </div>
 
 <!-- Badges de Contato e Cartão Digital -->
