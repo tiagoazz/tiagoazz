@@ -1,10 +1,29 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tiagoazz/tiagoazz/main/logo%20robotik.jpg" alt="Robotik" width="150" />
+<img src="https://raw.githubusercontent.com/tiagoazz/tiagoazz/main/logo%20robotik.jpg" alt="Robotik" width="160" />
 
-# Tiago Azevedo Massarin
+<br/>
 
-**Engenheiro de IA • Administrador de Redes (Cisco) • Programador Sênior • Hacker Ético (Red & Blue Team) • Business Partner • FATEC**
+<svg width="100%" height="95" viewBox="0 0 900 95" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nomeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8">
+        <animate attributeName="stop-color" values="#38BDF8;#818CF8;#22D3EE;#38BDF8" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#E2E8F0">
+        <animate attributeName="stop-color" values="#E2E8F0;#38BDF8;#F8FAFC;#E2E8F0" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#38BDF8;#818CF8;#22D3EE" dur="5s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+  </defs>
+  <text x="50%" y="64" dominant-baseline="middle" text-anchor="middle" fill="url(#nomeGrad)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="1.5">
+    TIAGO AZEVEDO MASSARIN
+  </text>
+</svg>
+
+**Engenheiro de IA • Administrador de Redes (Cisco) • Programador Sénior • Hacker Ético (Red & Blue Team) • Business Partner • FATEC**
 
 [![Cartão Digital](https://img.shields.io/badge/Cart%C3%A3o_Digital-Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/tiago.azevedo.massarin)
 [![Robotik](https://img.shields.io/badge/Robotik-IA_e_Cybersecurity-0EA5E9?style=for-the-badge&logo=googlecloud&logoColor=white)](https://robotikoficial.cloud)
@@ -16,11 +35,11 @@
 
 ## 🚀 Atuação Estratégica, Engenharia & Cibersegurança
 
-Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**, **Administração de Redes & Cibersegurança (Red Team & Blue Team)**, **Desenvolvimento Sênior** e **Business Partner (Informática para Negócios, RH e Resultados)**:
+Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**, **Administração de Redes & Cibersegurança (Red Team & Blue Team)**, **Desenvolvimento Sénior** e **Business Partner (Informática para Negócios, RH e Resultados)**:
 
-* 🤖 **Engenheiro de IA & Automação:** Arquitetura de agentes autônomos, orquestração multi-agente, pipelines de processamento de voz e vídeo, integrações via APIs/Webhooks e plataformas SaaS B2B (**Robotik Farol**, **VERSO NR-1**, **Athos Minuta IA**).
-* 💻 **Programador Sênior (Full-Stack & SaaS):** Desenvolvimento de aplicações escaláveis, CRMs omnichannel, bancos de dados relacionais, sistemas de pagamentos recorrentes e arquitetura multi-tenant.
-* 🌐 **Administrador de Redes (Cisco):** Projeto e operação de topologias corporativas Cisco, roteamento e switching, segmentação por VLANs, IPv4/IPv6, servidores Linux, cabeamento estruturado e infraestrutura cloud.
+* 🤖 **Engenheiro de IA & Automação:** Arquitetura de agentes autónomos, orquestração multi-agente, pipelines de processamento de voz e vídeo, integrações via APIs/Webhooks e plataformas SaaS B2B (**Robotik Farol**, **VERSO NR-1**, **Athos Minuta IA**).
+* 💻 **Programador Sénior (Full-Stack & SaaS):** Desenvolvimento de aplicações escaláveis, CRMs omnichannel, bases de dados relacionais, sistemas de pagamentos recorrentes e arquitetura multi-tenant.
+* 🌐 **Administrador de Redes (Cisco):** Projeto e operação de topologias corporativas Cisco, encaminhamento e comutação, segmentação por VLANs, IPv4/IPv6, servidores Linux, cablagem estruturada e infraestrutura cloud.
 * 🛡️ **Hacker Ético (Red Team & Blue Team):** Defesa de perímetro, firewalls, VPN IPsec, hardening e resposta a incidentes (**Blue Team**), somados a testes de intrusão, análise de vulnerabilidades e avaliação defensiva de superfície de ataque (**Red Team**), além de adequação técnica à LGPD.
 * 🤝 **Business Partner, RH & Resultados:** Alinhamento estratégico entre tecnologia, pessoas e negócios — gestão de riscos psicossociais (NR-1), recrutamento estruturado (**Viabilize RH**), People Analytics, modelagem de ROI e governança corporativa.
 
@@ -33,12 +52,12 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 | **🛡️ Cibersegurança (Red & Blue Team)** | Ethical Hacking, Pentest & Análise de Vulnerabilidades, Nmap / Wireshark / Scapy, Hardening Linux & Windows, Firewalls (Cisco IOS / ASA) & ACLs, VPN IPsec Site-to-Site, AAA & Mitigação Camada 2, Endpoint Security, Forense & Resposta a Incidentes, LGPD Compliance |
 | **🌐 Administração de Redes & Infra** | Cisco IOS, Routing & Switching (CCNA), VLANs & Subnetting (IPv4/IPv6), Servidores Linux, DNS / DHCP / HTTP(S) / SSH, Cabeamento Estruturado & Camada Física, Cloudflare & GCP |
 | **💻 Engenharia de Software** | Python, JavaScript / TypeScript, Node.js, React, HTML5 / CSS3, PostgreSQL & MySQL, REST APIs & Webhooks, OpenFire (XMPP), Docker, Git / GitHub, Arquitetura Multi-Tenant SaaS |
-| **🤖 Inteligência Artificial & Dados** | Agentes Autônomos & LLMs, Engenharia de Prompt & RAG, OpenRouter, n8n (Workflows Avançados), Whisper (Speech-to-Text), TTS & Automação de Mídia (FFmpeg), WhatsApp Cloud API, Data Analytics & KPIs |
+| **🤖 Inteligência Artificial & Dados** | Agentes Autónomos & LLMs, Engenharia de Prompt & RAG, OpenRouter, n8n (Workflows Avançados), Whisper (Speech-to-Text), TTS & Automação de Mídia (FFmpeg), WhatsApp Cloud API, Data Analytics & KPIs |
 | **📊 Negócios, RH & Gestão de Pessoas** | HR Business Partner, Informática para Negócios, Gestão de Riscos Psicossociais (NR-1 / PGR), Recrutamento, Seleção & Headhunting, People Analytics & Avaliação de Desempenho, Plano de Cargos, Salários & Folha, Planejamento Estratégico & ROI, Gestão de Processos (BPM), Análise Financeira & Fluxo de Caixa |
 
 ---
 
-## 🏅 Formação Acadêmica & Certificações
+## 🏅 Formação Académica & Certificações
 
 | Área | Formação / Certificação | Instituição / Emissor |
 | :--- | :--- | :--- |
