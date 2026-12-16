@@ -1,12 +1,13 @@
-<!-- Banner Superior Animado -->
+<!-- Cabeçalho Limpo e Estável -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:06B6D4&height=210&section=header&text=Tiago%20Azevedo%20Massarin&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Network%20Admin%20(Cisco)%20%7C%20Senior%20Dev%20%7C%20Red%20e%20Blue%20Team&descAlignY=60&descSize=15" width="100%" />
+  <h1>Tiago Azevedo Massarin</h1>
+  <p><strong>AI Engineer • Network Admin (Cisco) • Senior Full-Stack Developer • Red & Blue Team • Business Partner</strong></p>
 </div>
 
 <!-- Texto Animado com Efeito de Digitação -->
 <div align="center">
   <a href="https://linktr.ee/tiago.azevedo.massarin">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=75&lines=Engenheiro+de+IA+%7C+Administrador+de+Redes+%7C+Programador+S%C3%AAnior;Ethical+Hacker+(Red+e+Blue+Team)+%7C+Business+Partner+%7C+FATEC" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=true&repeat=true&width=840&height=70&lines=Engenheiro+de+IA+%7C+Administrador+de+Redes+%7C+Programador+S%C3%AAnior;Ethical+Hacker+(Red+e+Blue+Team)+%7C+Business+Partner+%7C+FATEC" alt="Typing SVG" />
   </a>
 </div>
 
@@ -79,22 +80,8 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 
 ---
 
-### 📊 Métricas & Gráfico de Atividade no GitHub
-
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=tiagoazz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tiagoazz&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tiagoazz&theme=tokyonight&hide_border=true" />
-</div>
+### 📈 Atividade & Métricas no GitHub
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=tiagoazz&theme=tokyo-night&hide_border=true&area=true" width="95%" />
-</div>
-
-<!-- Rodapé Animado -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E3A8A,100:0D1117&height=110&section=footer" width="100%" />
 </div>
