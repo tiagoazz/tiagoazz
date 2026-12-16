@@ -23,7 +23,7 @@
   </text>
 </svg>
 
-**Engenheiro de IA • Administrador de Redes (Cisco) • Programador Sénior • Hacker Ético (Red & Blue Team) • Business Partner • FATEC**
+**Engenheiro de IA • Administrador de Redes (Cisco) • Programador Sénior • Hacker Ético (Red & Blue Team) • Business Partner • **
 
 [![Cartão Digital](https://img.shields.io/badge/Cart%C3%A3o_Digital-Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/tiago.azevedo.massarin)
 [![Robotik](https://img.shields.io/badge/Robotik-IA_e_Cybersecurity-0EA5E9?style=for-the-badge&logo=googlecloud&logoColor=white)](https://robotikoficial.cloud)
