@@ -4,29 +4,21 @@
 
 <br/>
 
-<svg width="100%" height="125" viewBox="0 0 1100 125" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" height="95" viewBox="0 0 900 95" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="nomeDestaque" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="nomeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8">
-        <animate attributeName="stop-color" values="#38BDF8;#34D399;#818CF8;#38BDF8" dur="4s" repeatCount="indefinite" />
+        <animate attributeName="stop-color" values="#38BDF8;#818CF8;#22D3EE;#38BDF8" dur="5s" repeatCount="indefinite" />
       </stop>
-      <stop offset="50%" stop-color="#FFFFFF">
-        <animate attributeName="stop-color" values="#FFFFFF;#22D3EE;#FDE047;#FFFFFF" dur="4s" repeatCount="indefinite" />
+      <stop offset="50%" stop-color="#E2E8F0">
+        <animate attributeName="stop-color" values="#E2E8F0;#38BDF8;#F8FAFC;#E2E8F0" dur="5s" repeatCount="indefinite" />
       </stop>
       <stop offset="100%" stop-color="#22D3EE">
-        <animate attributeName="stop-color" values="#22D3EE;#818CF8;#34D399;#22D3EE" dur="4s" repeatCount="indefinite" />
+        <animate attributeName="stop-color" values="#22D3EE;#38BDF8;#818CF8;#22D3EE" dur="5s" repeatCount="indefinite" />
       </stop>
     </linearGradient>
-    <filter id="glowNome" x="-10%" y="-20%" width="120%" height="140%">
-      <feGaussianBlur stdDeviation="4" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
   </defs>
-  <rect x="30" y="16" width="1040" height="92" rx="14" fill="#0B1120" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.45" />
-  <text x="50%" y="66" dominant-baseline="middle" text-anchor="middle" fill="url(#nomeDestaque)" filter="url(#glowNome)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="2.5">
+  <text x="50%" y="64" dominant-baseline="middle" text-anchor="middle" fill="url(#nomeGrad)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="1.5">
     TIAGO AZEVEDO MASSARIN
   </text>
 </svg>
@@ -74,3 +66,22 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 | **Cibersegurança & CyberOps** | Network Security, Endpoint Security, CyberOps / Segurança Cibernética & Networking Basics (+ Cisco Learn-A-Thon 2024 Award) | Cisco Networking Academy / SENAC & SENAI |
 | **Infraestrutura & TI** | Infraestrutura Web & Redes / Camada Física | Intelbras iTEC / Danki Code |
 | **Negócios, RH & Dados** | Técnico em Recursos Humanos, Data Analytics Essentials, Branding, Finanças & E-Commerce | SENAC / Cisco / Santander Avançar+ / SEBRAE |
+
+---
+
+## 🛠️ Stack Principal
+
+<div align="center">
+
+[![Stack](https://skillicons.dev/icons?i=linux,kali,python,js,ts,nodejs,react,postgres,mysql,docker,git,github,gcp,cloudflare&perline=7)](https://skillicons.dev)
+
+</div>
+
+---
+
+## 📌 Ecossistema & Projetos
+
+- **Robotik Farol (`app.robotikoficial.cloud`):** CRM omnichannel e motor de agentes de IA no WhatsApp com pipelines Kanban, rotação multi-chip e automações via webhooks.
+- **VERSO (NR-1):** Plataforma de avaliação de riscos psicossociais e estruturação de Programa de Gerenciamento de Riscos (PGR).
+- **Athos Minuta IA:** Automação inteligente de minutas jurídicas, triagem diagnóstica e análise documental.
+- **Viabilize RH:** Consultoria estratégica em gente, cultura, recrutamento e gestão orientada a resultados.
