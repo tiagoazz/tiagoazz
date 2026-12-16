@@ -1,12 +1,14 @@
-<!-- Banner Superior (suba a imagem banner.png na raiz do repositório tiagoazz/tiagoazz) -->
+<!-- Cabeçalho com a Imagem Inicial Robotik -->
 <div align="center">
-  <img src="./banner.png" alt="Tiago Azevedo Massarin - Robotik" width="100%" />
+  <img src="./robotik.jpg" alt="Robotik Logo" width="160" />
+  <h1 style="margin-top: 10px;">Tiago Azevedo Massarin</h1>
+  <p><strong>Engenheiro de IA • Administrador de Redes (Cisco) • Programador Sênior • Ethical Hacker (Red & Blue Team) • Business Partner • FATEC</strong></p>
 </div>
 
 <!-- Texto Animado com Efeito de Digitação -->
 <div align="center">
   <a href="https://linktr.ee/tiago.azevedo.massarin">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=840&height=70&lines=Engenheiro+de+IA+%7C+Administrador+de+Redes+%7C+Programador+S%C3%AAnior;Ethical+Hacker+(Red+e+Blue+Team)+%7C+Business+Partner+%7C+FATEC" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=true&repeat=true&width=840&height=70&lines=Engenheiro+de+IA+%7C+Administrador+de+Redes+%7C+Programador+S%C3%AAnior;Ethical+Hacker+(Red+e+Blue+Team)+%7C+Business+Partner+%7C+FATEC" alt="Typing SVG" />
   </a>
 </div>
 
@@ -16,7 +18,7 @@
     <img src="https://img.shields.io/badge/Cart%C3%A3o_Digital-Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white" />
   </a>
   <a href="https://robotikoficial.cloud" target="_blank">
-    <img src="https://img.shields.io/badge/Robotik-IA_e_Cybersecurity-0B1E3D?style=for-the-badge&logo=googlecloud&logoColor=white" />
+    <img src="https://img.shields.io/badge/Robotik-IA_e_Cybersecurity-0EA5E9?style=for-the-badge&logo=googlecloud&logoColor=white" />
   </a>
   <a href="mailto:tiago.azevedo.massarin@gmail.com">
     <img src="https://img.shields.io/badge/Contato-E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -34,7 +36,7 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 - 🤖 **Engenheiro de IA & Automação:** Arquitetura de agentes autônomos, orquestração multi-agente, pipelines de processamento de voz/vídeo, integrações via APIs/Webhooks e plataformas SaaS B2B (**Robotik Farol**, **VERSO NR-1**, **Athos Minuta IA**).
 - 💻 **Programador Sênior (Full-Stack & SaaS):** Desenvolvimento de aplicações escaláveis, CRMs omnichannel, bancos de dados relacionais, sistemas de pagamentos recorrentes e arquitetura multi-tenant.
 - 🛡️ **Administrador de Redes & Ethical Hacker (Blue Team & Red Team):** Projeto e operação de topologias corporativas Cisco, defesa de perímetro e endpoints (**Blue Team**), testes de intrusão, análise de vulnerabilidades e engenharia social defensiva (**Red Team**), além de adequação técnica à LGPD.
-- 🤝 **Business Partner, RH & Resultados:** Alinhamento estratégico entre tecnologia, pessoas e negócios — gestão de riscos psicossociais (NR-1), recrutamento estruturado (**Viabilize RH**), People Analytics, modelagem de ROI e governança corporativa.
+- 🤝 **Business Partner, RH & Resultados:** Alinhamento estratégico entre pessoas, processos e tecnologia — gestão de riscos psicossociais (NR-1), recrutamento estruturado (**Viabilize RH**), People Analytics, modelagem de ROI e governança corporativa.
 
 ---
 
@@ -83,8 +85,4 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=tiagoazz&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tiagoazz&theme=tokyonight" width="95%" />
 </div>
