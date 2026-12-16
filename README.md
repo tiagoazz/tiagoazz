@@ -52,4 +52,53 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 
 ### 🏅 Formação Acadêmica & Certificações Verificadas
 
-<div
+<div align="center">
+  <img src="https://img.shields.io/badge/Cisco-CCNAv7_ITN_%7C_SRWE_%7C_ENSA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco-Network_e_Endpoint_Security-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cybersecurity-Red_e_Blue_Team-DC2626?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Intelbras_iTEC-Camada_F%C3%ADsica_e_Redes-00A335?style=for-the-badge&logo=shield&logoColor=white" />
+</div>
+
+<br/>
+
+| Área | Formação / Certificação | Instituição / Emissor |
+| :--- | :--- | :--- |
+| **Graduação & Tecnologia** | **Bacharelado em Administração de Empresas**, **Análise e Desenvolvimento de Sistemas (ADS)** & **Técnico em Informática** | FAMAR / Ensino Superior & SENAC |
+| **Redes & Cisco** | **CCNAv7:** Introduction to Networks (ITN), Switching, Routing & Wireless Essentials (SRWE) e Enterprise Networking, Security & Automation (ENSA) | Cisco Networking Academy / SENAC & SENAI |
+| **Cibersegurança & CyberOps** | **Network Security**, **Endpoint Security**, **CyberOps / Segurança Cibernética** & **Networking Basics** (+ Cisco Learn-A-Thon 2024 Award) | Cisco Networking Academy / SENAC & SENAI |
+| **Infraestrutura & TI** | **Infraestrutura Web** & **Redes / Camada Física** | Intelbras iTEC / Danki Code |
+| **Negócios, RH & Dados** | **Técnico em Recursos Humanos**, **Data Analytics Essentials**, **Branding**, **Finanças** & **E-Commerce** | SENAC / Cisco / Santander Avançar+ / SEBRAE |
+
+---
+
+### 🛠️ Stack Principal
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=linux,kali,python,js,ts,nodejs,react,postgres,mysql,docker,git,github,gcp,cloudflare&perline=7" />
+</div>
+
+---
+
+### 📊 Métricas & Atividade no GitHub
+
+<div align="center">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=tiagoazz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tiagoazz&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tiagoazz&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+### 🐍 Gráfico de Contribuições Animado (Snake)
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tiagoazz/tiagoazz/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</div>
+
+<!-- Rodapé Animado -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E3A8A,100:0D1117&height=110&section=footer" width="100%" />
+</div>
