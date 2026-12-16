@@ -23,7 +23,7 @@
   </text>
 </svg>
 
-**Engenheiro de IA • Administrador de Redes (Cisco) • Programador Sénior • Hacker Ético (Red & Blue Team) • Business Partner • **
+**Engenheiro de IA • Administrador de Redes (Cisco) • Programador Sénior • Hacker Ético (Red & Blue Team) • Business Partner • FATEC**
 
 [![Cartão Digital](https://img.shields.io/badge/Cart%C3%A3o_Digital-Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/tiago.azevedo.massarin)
 [![Robotik](https://img.shields.io/badge/Robotik-IA_e_Cybersecurity-0EA5E9?style=for-the-badge&logo=googlecloud&logoColor=white)](https://robotikoficial.cloud)
@@ -37,11 +37,11 @@
 
 Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**, **Administração de Redes & Cibersegurança (Red Team & Blue Team)**, **Desenvolvimento Sénior** e **Business Partner (Informática para Negócios, RH e Resultados)**:
 
-- 🤖 **Engenheiro de IA & Automação:** Arquitetura de agentes autónomos, orquestração multi-agente, pipelines de processamento de voz e vídeo, integrações via APIs/Webhooks e plataformas SaaS B2B (**Robotik Farol**, **VERSO NR-1**, **Athos Minuta IA**).
-- 💻 **Programador Sénior (Full-Stack & SaaS):** Desenvolvimento de aplicações escaláveis, CRMs omnichannel, bases de dados relacionais, sistemas de pagamentos recorrentes e arquitetura multi-tenant.
-- 🌐 **Administrador de Redes (Cisco):** Projeto e operação de topologias corporativas Cisco, encaminhamento e comutação, segmentação por VLANs, IPv4/IPv6, servidores Linux, cablagem estruturada e infraestrutura cloud.
-- 🛡️ **Hacker Ético (Red Team & Blue Team):** Defesa de perímetro, firewalls, VPN IPsec, hardening e resposta a incidentes (**Blue Team**), somados a testes de intrusão, análise de vulnerabilidades e avaliação defensiva de superfície de ataque (**Red Team**), além de adequação técnica à LGPD.
-- 🤝 **Business Partner, RH & Resultados:** Alinhamento estratégico entre tecnologia, pessoas e negócios — gestão de riscos psicossociais (NR-1), recrutamento estruturado (**Viabilize RH**), People Analytics, modelagem de ROI e governança corporativa.
+* 🤖 **Engenheiro de IA & Automação:** Arquitetura de agentes autónomos, orquestração multi-agente, pipelines de processamento de voz e vídeo, integrações via APIs/Webhooks e plataformas SaaS B2B (**Robotik Farol**, **VERSO NR-1**, **Athos Minuta IA**).
+* 💻 **Programador Sénior (Full-Stack & SaaS):** Desenvolvimento de aplicações escaláveis, CRMs omnichannel, bases de dados relacionais, sistemas de pagamentos recorrentes e arquitetura multi-tenant.
+* 🌐 **Administrador de Redes (Cisco):** Projeto e operação de topologias corporativas Cisco, encaminhamento e comutação, segmentação por VLANs, IPv4/IPv6, servidores Linux, cablagem estruturada e infraestrutura cloud.
+* 🛡️ **Hacker Ético (Red Team & Blue Team):** Defesa de perímetro, firewalls, VPN IPsec, hardening e resposta a incidentes (**Blue Team**), somados a testes de intrusão, análise de vulnerabilidades e avaliação defensiva de superfície de ataque (**Red Team**), além de adequação técnica à LGPD.
+* 🤝 **Business Partner, RH & Resultados:** Alinhamento estratégico entre tecnologia, pessoas e negócios — gestão de riscos psicossociais (NR-1), recrutamento estruturado (**Viabilize RH**), People Analytics, modelagem de ROI e governança corporativa.
 
 ---
 
@@ -81,7 +81,7 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 
 ## 📌 Ecossistema & Projetos
 
-- **Robotik Farol (`app.robotikoficial.cloud`):** CRM omnichannel e motor de agentes de IA no WhatsApp com pipelines Kanban, rotação multi-chip e automações via webhooks.
-- **VERSO (NR-1):** Plataforma de avaliação de riscos psicossociais e estruturação de Programa de Gerenciamento de Riscos (PGR).
-- **Athos Minuta IA:** Automação inteligente de minutas jurídicas, triagem diagnóstica e análise documental.
-- **Viabilize RH:** Consultoria estratégica em gente, cultura, recrutamento e gestão orientada a resultados.
+* **Robotik Farol (`app.robotikoficial.cloud`):** CRM omnichannel e motor de agentes de IA no WhatsApp com pipelines Kanban, rotação multi-chip e automações via webhooks.
+* **VERSO (NR-1):** Plataforma de avaliação de riscos psicossociais e estruturação de Programa de Gerenciamento de Riscos (PGR).
+* **Athos Minuta IA:** Automação inteligente de minutas jurídicas, triagem diagnóstica e análise documental.
+* **Viabilize RH:** Consultoria estratégica em gente, cultura, recrutamento e gestão orientada a resultados.
