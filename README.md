@@ -85,3 +85,12 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 * **VERSO (NR-1):** Plataforma de avaliação de riscos psicossociais e estruturação de Programa de Gerenciamento de Riscos (PGR).
 * **Athos Minuta IA:** Automação inteligente de minutas jurídicas, triagem diagnóstica e análise documental.
 * **Viabilize RH:** Consultoria estratégica em gente, cultura, recrutamento e gestão orientada a resultados.
+
+---
+
+## 📚 Complemento & Referências
+
+* **Cartão Digital & Canais Oficiais:** [linktr.ee/tiago.azevedo.massarin](https://linktr.ee/tiago.azevedo.massarin)
+* **Portal & Infraestrutura Robotik:** [robotikoficial.cloud](https://robotikoficial.cloud)
+* **Repositórios & Código no GitHub:** [github.com/tiagoazz](https://github.com/tiagoazz)
+* **Base Técnica & Formação:** Laboratórios e certificações em Redes e Cibersegurança (Cisco Networking Academy / SENAC / SENAI), Infraestrutura Física (Intelbras iTEC), Gestão & Negócios (FATEC / FAMAR / SENAC) e conformidade regulatória (LGPD e NR-1).
