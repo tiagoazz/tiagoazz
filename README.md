@@ -1,75 +1,53 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tiagoazz/tiagoazz/main/logo%20robotik.jpg" alt="Robotik" width="160" />
+<img src="https://raw.githubusercontent.com/tiagoazz/tiagoazz/main/logo%20robotik.jpg" alt="Robotik" width="120" />
 
-<br/>
+# TIAGO AZEVEDO MASSARIN
 
-<svg width="100%" height="95" viewBox="0 0 900 95" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="nomeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8">
-        <animate attributeName="stop-color" values="#38BDF8;#818CF8;#22D3EE;#38BDF8" dur="5s" repeatCount="indefinite" />
-      </stop>
-      <stop offset="50%" stop-color="#E2E8F0">
-        <animate attributeName="stop-color" values="#E2E8F0;#38BDF8;#F8FAFC;#E2E8F0" dur="5s" repeatCount="indefinite" />
-      </stop>
-      <stop offset="100%" stop-color="#22D3EE">
-        <animate attributeName="stop-color" values="#22D3EE;#38BDF8;#818CF8;#22D3EE" dur="5s" repeatCount="indefinite" />
-      </stop>
-    </linearGradient>
-  </defs>
-  <text x="50%" y="64" dominant-baseline="middle" text-anchor="middle" fill="url(#nomeGrad)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="1.5">
-    TIAGO AZEVEDO MASSARIN
-  </text>
-</svg>
+**Engenheiro de IA & Automação • Administrador de Redes (Cisco) • Desenvolvedor Full-Stack Sênior • Red & Blue Team • Business Partner**
 
-**Engenheiro de IA • Administrador de Redes (Cisco) • Programador Sénior • Hacker Ético (Red & Blue Team) • Business Partner • FATEC**
-
-[![Cartão Digital](https://img.shields.io/badge/Cart%C3%A3o_Digital-Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/tiago.azevedo.massarin)
-[![Robotik](https://img.shields.io/badge/Robotik-IA_e_Cybersecurity-0EA5E9?style=for-the-badge&logo=googlecloud&logoColor=white)](https://robotikoficial.cloud)
-[![E-mail](https://img.shields.io/badge/Contato-E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tiago.azevedo.massarin@gmail.com)
+[![Linktree](https://img.shields.io/badge/Linktree-Perfil_%26_Links-22C55E?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/tiago.azevedo.massarin)
+[![Robotik](https://img.shields.io/badge/Robotik-Solu%C3%A7%C3%B5es_em_IA-0284C7?style=for-the-badge&logo=googlecloud&logoColor=white)](https://robotikoficial.cloud)
+[![E-mail](https://img.shields.io/badge/E--mail-Contato_Direto-DC2626?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tiago.azevedo.massarin@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 Atuação Estratégica, Engenharia & Cibersegurança
+## Perfil Profissional
 
-Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**, **Administração de Redes & Cibersegurança (Red Team & Blue Team)**, **Desenvolvimento Sénior** e **Business Partner (Informática para Negócios, RH e Resultados)**:
+Atuo na interseção entre **Engenharia de Inteligência Artificial**, **Infraestrutura & Cibersegurança (Red e Blue Team)**, **Desenvolvimento de Software** e **Gestão de Negócios (Informática para Negócios & RH)**. Meu foco é desenhar arquiteturas escaláveis, automatizar operações críticas e transformar tecnologia em resultado mensurável.
 
-* 🤖 **Engenheiro de IA & Automação:** Arquitetura de agentes autónomos, orquestração multi-agente, pipelines de processamento de voz e vídeo, integrações via APIs/Webhooks e plataformas SaaS B2B (**Robotik Farol**, **VERSO NR-1**, **Athos Minuta IA**).
-* 💻 **Programador Sénior (Full-Stack & SaaS):** Desenvolvimento de aplicações escaláveis, CRMs omnichannel, bases de dados relacionais, sistemas de pagamentos recorrentes e arquitetura multi-tenant.
-* 🌐 **Administrador de Redes (Cisco):** Projeto e operação de topologias corporativas Cisco, encaminhamento e comutação, segmentação por VLANs, IPv4/IPv6, servidores Linux, cablagem estruturada e infraestrutura cloud.
-* 🛡️ **Hacker Ético (Red Team & Blue Team):** Defesa de perímetro, firewalls, VPN IPsec, hardening e resposta a incidentes (**Blue Team**), somados a testes de intrusão, análise de vulnerabilidades e avaliação defensiva de superfície de ataque (**Red Team**), além de adequação técnica à LGPD.
-* 🤝 **Business Partner, RH & Resultados:** Alinhamento estratégico entre tecnologia, pessoas e negócios — gestão de riscos psicossociais (NR-1), recrutamento estruturado (**Viabilize RH**), People Analytics, modelagem de ROI e governança corporativa.
+* **Inteligência Artificial & Automação:** Agentes autônomos, fluxos multi-etapa, pipelines de áudio e mídia, integrações via APIs/Webhooks e plataformas SaaS B2B (**Robotik Farol**, **VERSO NR-1**, **Athos Minuta IA**).
+* **Engenharia de Software:** Sistemas full-stack, aplicações multi-tenant, CRMs omnichannel, bancos de dados relacionais e fluxos de cobrança/automação.
+* **Redes & Cibersegurança (Red & Blue Team):** Topologias corporativas Cisco, roteamento, comutação, VLANs, servidores Linux, hardening, firewalls, VPNs, análise de vulnerabilidades, testes defensivos e conformidade técnica com a LGPD.
+* **Business Partner & Gestão:** Alinhamento entre operação, pessoas e retorno financeiro (ROI), gestão de riscos psicossociais (NR-1), recrutamento estruturado (**Viabilize RH**), indicadores e processos.
 
 ---
 
-## 🧠 Matriz de Skills
+## Competências Técnicas & Gestão
 
-| Domínio | Competências, Protocolos & Tecnologias |
+| Frente | Tecnologias, Protocolos & Práticas |
 | :--- | :--- |
-| **🛡️ Cibersegurança (Red & Blue Team)** | Ethical Hacking, Pentest & Análise de Vulnerabilidades, Nmap / Wireshark / Scapy, Hardening Linux & Windows, Firewalls (Cisco IOS / ASA) & ACLs, VPN IPsec Site-to-Site, AAA & Mitigação Camada 2, Endpoint Security, Forense & Resposta a Incidentes, LGPD Compliance |
-| **🌐 Administração de Redes & Infra** | Cisco IOS, Routing & Switching (CCNA), VLANs & Subnetting (IPv4/IPv6), Servidores Linux, DNS / DHCP / HTTP(S) / SSH, Cabeamento Estruturado & Camada Física, Cloudflare & GCP |
-| **💻 Engenharia de Software** | Python, JavaScript / TypeScript, Node.js, React, HTML5 / CSS3, PostgreSQL & MySQL, REST APIs & Webhooks, OpenFire (XMPP), Docker, Git / GitHub, Arquitetura Multi-Tenant SaaS |
-| **🤖 Inteligência Artificial & Dados** | Agentes Autónomos & LLMs, Engenharia de Prompt & RAG, OpenRouter, n8n (Workflows Avançados), Whisper (Speech-to-Text), TTS & Automação de Mídia (FFmpeg), WhatsApp Cloud API, Data Analytics & KPIs |
-| **📊 Negócios, RH & Gestão de Pessoas** | HR Business Partner, Informática para Negócios, Gestão de Riscos Psicossociais (NR-1 / PGR), Recrutamento, Seleção & Headhunting, People Analytics & Avaliação de Desempenho, Plano de Cargos, Salários & Folha, Planejamento Estratégico & ROI, Gestão de Processos (BPM), Análise Financeira & Fluxo de Caixa |
+| **IA & Automação** | Agentes de IA, LLMs, RAG, `n8n`, `OpenRouter`, `Whisper`, `FFmpeg`, WhatsApp Cloud API, REST APIs & Webhooks |
+| **Desenvolvimento** | `Python`, `JavaScript`, `TypeScript`, `Node.js`, `React`, `HTML5`, `CSS3`, `PostgreSQL`, `MySQL`, `Docker`, `Git` |
+| **Redes & Segurança** | Cisco IOS, CCNA, VLANs, IPv4/IPv6, Linux Server, DNS/DHCP/SSH, Cabeamento Estruturado, Red & Blue Team, Hardening, LGPD |
+| **Negócios & RH** | Informática para Negócios, HR Business Partner, NR-1 / PGR, Recrutamento & Seleção, People Analytics, BPM, ROI & Gestão |
 
 ---
 
-## 🏅 Formação Académica & Certificações
+## Formação & Certificações
 
-| Área | Formação / Certificação | Instituição / Emissor |
+| Nível / Área | Detalhamento | Instituição / Emissor |
 | :--- | :--- | :--- |
-| **Ensino Superior & Técnico** | Informática para Negócios, Bacharelado em Administração de Empresas, Análise e Desenvolvimento de Sistemas (ADS) & Técnico em Informática | FATEC / FAMAR / SENAC |
-| **Redes & Cisco** | CCNAv7: Introduction to Networks (ITN), Switching, Routing & Wireless Essentials (SRWE) e Enterprise Networking, Security & Automation (ENSA) | Cisco Networking Academy / SENAC & SENAI |
-| **Cibersegurança & CyberOps** | Network Security, Endpoint Security, CyberOps / Segurança Cibernética & Networking Basics (+ Cisco Learn-A-Thon 2024 Award) | Cisco Networking Academy / SENAC & SENAI |
-| **Infraestrutura & TI** | Infraestrutura Web & Redes / Camada Física | Intelbras iTEC / Danki Code |
-| **Negócios, RH & Dados** | Técnico em Recursos Humanos, Data Analytics Essentials, Branding, Finanças & E-Commerce | SENAC / Cisco / Santander Avançar+ / SEBRAE |
+| **Graduação & Técnico** | Informática para Negócios, Administração de Empresas, Análise e Desenvolvimento de Sistemas (ADS) & Técnico em Informática | FATEC / FAMAR / SENAC |
+| **Redes & Cisco** | CCNAv7 (ITN, SRWE, ENSA), Network Security, Endpoint Security, CyberOps & Networking Basics | Cisco Networking Academy / SENAC / SENAI |
+| **Infraestrutura & TI** | Infraestrutura Web & Camada Física de Redes | Intelbras iTEC / Danki Code |
+| **Gestão, RH & Dados** | Técnico em Recursos Humanos, Data Analytics Essentials, Branding, Finanças & E-Commerce | SENAC / Cisco / Santander Avançar+ / SEBRAE |
 
 ---
 
-## 🛠️ Stack Principal
+## Stack Principal
 
 <div align="center">
 
@@ -79,9 +57,10 @@ Profissional multidisciplinar unindo **Engenharia de Inteligência Artificial**,
 
 ---
 
-## 📌 Ecossistema & Projetos
+## Projetos & Referências
 
-* **Robotik Farol (`app.robotikoficial.cloud`):** CRM omnichannel e motor de agentes de IA no WhatsApp com pipelines Kanban, rotação multi-chip e automações via webhooks.
-* **VERSO (NR-1):** Plataforma de avaliação de riscos psicossociais e estruturação de Programa de Gerenciamento de Riscos (PGR).
-* **Athos Minuta IA:** Automação inteligente de minutas jurídicas, triagem diagnóstica e análise documental.
-* **Viabilize RH:** Consultoria estratégica em gente, cultura, recrutamento e gestão orientada a resultados.
+* **Robotik Farol (`app.robotikoficial.cloud`):** CRM omnichannel e operação com agentes de IA no WhatsApp, funil Kanban e automações.
+* **VERSO (NR-1):** Solução voltada à avaliação de riscos psicossociais e estruturação de PGR.
+* **Athos Minuta IA:** Automação e apoio à elaboração de minutas e análise documental.
+* **Viabilize RH:** Consultoria em recrutamento, gestão de pessoas e soluções alinhadas ao negócio.
+* **Canais Oficiais:** [Linktree](https://linktr.ee/tiago.azevedo.massarin) • [Robotik](https://robotikoficial.cloud) • [GitHub](https://github.com/tiagoazz)
